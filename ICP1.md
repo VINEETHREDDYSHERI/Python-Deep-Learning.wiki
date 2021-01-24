@@ -3,7 +3,7 @@ Welcome to In-class Programming Assignment-1
 In these, I have learned about the basics of the python programming language. And also difference between the Python2 and Python3 versions.
 
 
-Made use input function to get the user input then made use of index slicing to remove the last characters of a string and also reversing of the string.
+Made use of 'input' function to get the user input then made use of index slicing to remove the last characters of a string and also reversing of the string.
 
 Written a program that will accept user input to perform the basic arithmetic operations.
 
