@@ -2,6 +2,8 @@ Welcome to In-class Programming Assignment-1
 
 In these, I have learned about the basics of the python programming language. 
 
+[ICP1 Video Link](https://youtu.be/sqGcdLiG7gk)
+
 Difference between the Python2 and Python3 versions.
 
 1) 'print' keyword in Python2 is replaced by 'print()' function in Python3
