@@ -1,6 +1,6 @@
 Welcome to In-class Programming Assignment-2
 
-**Description:** In these ICP2, I have learned about the loops, Tuples, Lists, Functions and also how to read and write to a file.
+**Description:** Solving the problems by using loops and python programming data structure like Tuples, Lists, Functions and also how to read/ write the file.
 
 **Objective:** Getting familiar with python programming data structure and writing an efficient code by making use of functions.
 
