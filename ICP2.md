@@ -24,9 +24,9 @@ In the program, To accept only Non-Negative Integer written a function which wil
 
 The function **createWordCountDict** will return Dictionary with words as key and word count as the value and the function **writeWordCountToFile** will write word and its wordCount to the wordCountOutput.txt File. In the function createWordCountDict, will open the wordCountInput.txt file in read format. Will read each line and will split each line that are separated by _space_. Gonna check if the word is already present in the dictionary if so will increment its value otherwise will add to dictionary with its value as 1 and return the list once all the content in the file are done with above process. In the function writeWordCountToFile, will write the word and its count of each word in new line. Will remove the word from the dictionary to avoid the writing the same word and it's count again in the file.
 
-**Video link:** 
+**Video link:**  [ICP2 Video](https://youtu.be/HVvX1X0tO80)
 
-**Conclusion**
+**Conclusion:**
 
 I learned about the loops, Tuples, Lists, Functions and also how to read and write to a file. It is straight forward and very easy to use when compared to JAVA language which i am familiar with.
 
