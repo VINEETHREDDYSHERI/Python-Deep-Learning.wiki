@@ -1,6 +1,6 @@
 Welcome to In-class Programming Assignment-3
 
-**Description:** The ICP3 involves writing a program by making using of class and inheritance concept. It even involves the web-scraping concept to get the content from the html pages. Also getting to know how to use numpy built-in functions and how important the Numpy is in the ML world.
+**Description:** It involves writing a program by making using of class and inheritance concept. And includes the web-scraping concept to get the content from the html pages. Also getting to know how to use numpy built-in functions and how important the Numpy is in the ML world.
 
 **Objective:** Getting familiar with inheritance concept, writing a program to retrieve the html page content and also solving the problem using numpy inbuilt functions.
 
