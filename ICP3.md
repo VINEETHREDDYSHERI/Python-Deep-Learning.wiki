@@ -6,7 +6,7 @@ Welcome to In-class Programming Assignment-3
 
 **Implementation:**
 
-1. Create a class Employee and then do the following
+Q1. Create a class Employee and then do the following
 * Create a data member to count the number of Employees
 * Create a constructor to initialize name, family, salary, department
 * Create a function to average salary
@@ -19,7 +19,7 @@ Welcome to In-class Programming Assignment-3
 
 Defined the Employee Class and FulltimeEmployee Class(which inherits the Employee class). Everytime an instance of Employee is created the __init__() method will be called which will increments the count of the **totalEmployee** and also Initializes the instance level attributes. The function **super()** will be used to call the init method of superclass i.e **Employee** class. Variable with two leading underscore indicates private level variable(which can be accessed within the class only) so **setSalary() and getSalary()** function can be used to set the value and get the value outside the class. The function **calculateAvgSalary()** will return the average salary of all the employees by making use of the class level attributes totalEmployee and totalSalary .
 
-2. Web scraping
+Q2. Web scraping
 Write a simple program that parse a Wiki page mentioned below and follow the instructions:
 https://en.wikipedia.org/wiki/Deep_learning
 * Print out the title of the page
@@ -32,7 +32,7 @@ https://en.wikipedia.org/wiki/Deep_learning
 The content of the site can be obtained by making use of the **requests.get()** function. BeautifulSoup will be used to parse the html data. The Title of the page can be accessed by **bsObj.title.string**. The function **bsObj.find_all("a")** will be used to get all the <a> data. In the for loop, will iterate through the **linksData** and write the href links to the file.
 
 
-3. Numpy 
+Q3. Numpy 
 Using NumPy create random vector of size 20 having only float in the range 1-20. Then reshape the array to 4 by 5.
 Then replace the max in each row by 0(axis=1)
 
