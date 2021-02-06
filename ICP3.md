@@ -29,7 +29,7 @@ https://en.wikipedia.org/wiki/Deep_learning
 
 ![Question2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab3/screenshots/Question2.png)
 
-The content of the site can be obtained by making use of the **requests.get()** function. BeautifulSoup will be used to parse the html data. The Title of the page can be accessed by **bsObj.title.string**. The function **bsObj.find_all("a")** will be used to get all the <a> data. In the for loop, will iterate through the **linksData** and write the href links to the file.
+The content of the site can be obtained by making use of the **requests.get()** function. BeautifulSoup will be used to parse the html data. The Title of the page can be accessed by **bsObj.title.string**. The function **bsObj.find_all("a")** will be used to get all the a tag related data. In the for loop, will iterate through the **linksData** and write the href links to the file.
 
 
 Q3. Numpy 
