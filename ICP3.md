@@ -39,3 +39,9 @@ Then replace the max in each row by 0(axis=1)
 ![Question3](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab3/screenshots/Question3.png)
 
 The function **np.random.uniform()** will creating the random 20 floating variables from 1 to 20. The first two arguments defines the range and the third argument define the numbers of elements that need to be generated. **reshape()** function will change the dimensionality of np array according to the tuple datatype argument that is passed in the function. The axis=0 indicates column and the axis=1 indicate the row. **np.max(reshapedData, axis=1)** will find the maximum value in each row. **np.where()** is a conditional function which will compare the two np array according to the condition passed in the first argument and if the condition is satisfied then replace will with second argument else with the third argument.
+
+**Video link:** 
+
+**Conclusion:**
+
+In these ICP3, I learned about the power of Numpy package for performing the arithmetic operation and how different the numpy array are from the python list. Also learned about the Web-scraping concept and how to write the code.
