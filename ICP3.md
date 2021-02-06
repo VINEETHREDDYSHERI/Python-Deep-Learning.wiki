@@ -8,7 +8,8 @@ Welcome to In-class Programming Assignment-3
 
 1. Create a class Employee and then do the following
 * Create a data member to count the number of Employees
-* Create a constructor to initialize name, family, salary, departmentCreate a function to average salary
+* Create a constructor to initialize name, family, salary, department
+* Create a function to average salary
 * Create a Fulltime Employee class and it should inherit the properties of Employee class
 * Create the instances of Fulltime Employee class and Employee class and call their member functions.
 
@@ -16,6 +17,7 @@ Welcome to In-class Programming Assignment-3
 
 ![Question1Part2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab3/screenshots/Question1Part2.png)
 
+Defined the Employee Class and FulltimeEmployee Class(which inherits the Employee class). Everytime instance of Employee is created then the count of the **totalEmployee** increments. **super()** will be used to call the init method of superclass i.e Employee. Variable with two leading underscore indicates private level variable(which can be accessed within the class only) so **setSalary()** function will be used to set the value. **calculateAvgSalary** will return the avgerage salary of all the employees.
 
 2. Web scraping
 Write a simple program that parse a Wiki page mentioned below and follow the instructions:
@@ -27,9 +29,14 @@ https://en.wikipedia.org/wiki/Deep_learning
 
 ![Question2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab3/screenshots/Question2.png)
 
+The content of the site can be obtained by making use of the **requests.get()** function. BeautifulSoup will be used to parse the html data. The Title of the page can be accessed by **bsObj.title.string**. The function **bsObj.find_all("a")** will be used to get all the <a> data. In the for loop, will iterate through the **linksData** and write the href links to the file.
+
+
 3. Numpy 
-Using NumPy create random vector of size 20 having only float in the range 1-20. Then reshape the array to 4by 5.
+Using NumPy create random vector of size 20 having only float in the range 1-20. Then reshape the array to 4 by 5.
 Then replace the max in each row by 0(axis=1)
 
 ![Question3](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab3/screenshots/Question3.png)
+
+The function **np.random.uniform()** will creating the random 20 floating variables from 1 to 20. The first two arguments defines the range and the third argument define the numbers of elements that need to be generated. **reshape()** function will change the dimensionality of np array according to the tuple argument. The axis=0 indicates column and axis=1 will indicate the row. **np.max(reshapedData, axis=1)** will find the maximum value in each row. np.where() is a conditional function.
 
