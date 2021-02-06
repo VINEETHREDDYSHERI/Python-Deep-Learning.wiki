@@ -1,0 +1,35 @@
+Welcome to In-class Programming Assignment-3
+
+**Description:** The ICP3 involves making using of class and inheritance concept, also web-scraping concept to get the content from the html pages and even involves the basics of Numpy and how important the Numpy is in the ML world.
+
+**Objective:** Getting familiar with inheritance concept, writing a program to retrieve the html page content and also solving the problem using numpy inbuilt functions.
+
+**Implementation:**
+
+1. Create a class Employee and then do the following
+* Create a data member to count the number of Employees
+* Create a constructor to initialize name, family, salary, departmentCreate a function to average salary
+* Create a Fulltime Employee class and it should inherit the properties of Employee class
+* Create the instances of Fulltime Employee class and Employee class and call their member functions.
+
+![Question1Part1](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab3/screenshots/Question1Part1.png)
+
+![Question1Part2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab3/screenshots/Question1Part2.png)
+
+
+2. Web scraping
+Write a simple program that parse a Wiki page mentioned below and follow the instructions:
+https://en.wikipedia.org/wiki/Deep_learning
+* Print out the title of the page
+* Find all the links in the page (‘a’ tag)
+* Iterate over each tag(above) then return the link using attribute "href" using get
+* Save all the links in the file
+
+![Question2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab3/screenshots/Question2.png)
+
+3. Numpy 
+Using NumPy create random vector of size 20 having only float in the range 1-20. Then reshape the array to 4by 5.
+Then replace the max in each row by 0(axis=1)
+
+![Question3](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab3/screenshots/Question3.png)
+
