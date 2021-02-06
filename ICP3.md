@@ -1,6 +1,6 @@
 Welcome to In-class Programming Assignment-3
 
-**Description:** The ICP3 involves making using of class and inheritance concept, also web-scraping concept to get the content from the html pages and even involves the basics of Numpy and how important the Numpy is in the ML world.
+**Description:** The ICP3 involves writing a program by making using of class and inheritance concept. It even involves the web-scraping concept to get the content from the html pages. Also getting to know how to use numpy built-in functions and how important the Numpy is in the ML world.
 
 **Objective:** Getting familiar with inheritance concept, writing a program to retrieve the html page content and also solving the problem using numpy inbuilt functions.
 
@@ -44,4 +44,6 @@ The function **np.random.uniform()** will creating the random 20 floating variab
 
 **Conclusion:**
 
-In these ICP3, I learned about the power of Numpy package for performing the arithmetic operation and how different the numpy array are from the python list. Also learned about the Web-scraping concept and how to write the code.
+In these ICP3, I learned about the power of Numpy package for performing the arithmetic operation and how different the numpy array are from the python list. Also learned about the Web-scraping concept and how to write the code. 
+
+The problem that I faced is how to replace the max value of reach row with zero and it got stored out with the help **np.where()** function.
