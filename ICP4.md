@@ -30,7 +30,7 @@ Other reason may be because of the small dataset, the algorithm is unable to tra
 The Naive bayes is performing well when compared to other SVM kernels(i.e poly, rbf, sigmoid)
 
 
-**Video link:** 
+**Video link:** [ICP4 Video Link](https://youtu.be/P1U0_e5xrWg)
 
 **Conclusion:**
 
