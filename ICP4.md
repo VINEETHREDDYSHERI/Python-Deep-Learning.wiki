@@ -7,6 +7,7 @@
 **Implementation:**
 
 1. find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class.Do you think we should keep this feature?
+Yeah we should keep these feature.
 
 ![Question1](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab4/screenshots/Question1.png)
 
