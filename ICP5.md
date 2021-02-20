@@ -10,6 +10,7 @@ Implementation:
 
 ![Question1-1](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/Question1-1.png)
 ![Question1-2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/Question1-2.png)
+![ScatterplotWithOutliers](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/plots/plotWithOutliers.png)
 
 Program will read the given dataset by using the read_csv function which is a part of pandas library. In GarageArea Boxplot (refer below boxplot), we can see the outliers above the value 938.25. 
 According to the InterQuartile range method, all the points outside the range (Q1-1.5*IQR, Q3+1.5*IQR)=(-27.75, 938.25) are the outliers where Q1 is 1st Quartile, Q3 3rd Quartile and IQR is InterQuartile range. In GarageArea feature, there are 21 outliers. 
@@ -27,7 +28,7 @@ Program will read the given dataset by using the read_csv function which is a pa
 
 ![RevenueRightSkewness](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/plots/RevenueRightSkewness.png)
 ![RevenueNoSkewness](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/plots/RevenueNoSkewness.png)
-
+![ActualVsPred-Q2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/plots/ActualVsPred-Q2.png)
 
 3. Find top 5 most correlated features to the target label(revenue) and then build a model on top of those 5 features. Evaluate the model using RMSE and R2 score and then compare the result with the RMSE and R2 you achieved in question 2.
 
@@ -36,6 +37,7 @@ Program will read the given dataset by using the read_csv function which is a pa
 
 Program will read the given dataset by using the read_csv function which is a part of pandas library. From the value and plot(refer to Question2 histogram plots) We can see that revenue has the right skewness. To remove the right skewness, apply logarithm over the revenue. To convert the categorical data to numerical data we can make use of the LabelEncoder from the sklearn.preprocessing module. Finding the top 5 features which has influence in predicting the revenue by making using of correlation. After dropping other features except the top 5 feature and revenue Split the data to test and training and fit the regression model. The R2 square and RMSE obtained is worst but better when compared to previous Question2 model. The scatter plots show how well the model is performing.
 
+![ActualVsPred-Q3](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/plots/ActualVsPred-Q3.png)
 
 Video link: 
 
