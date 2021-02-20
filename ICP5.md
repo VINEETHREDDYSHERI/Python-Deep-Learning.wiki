@@ -10,13 +10,13 @@ Implementation:
 
 ![Question1-1](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/Question1-1.png)
 ![Question1-2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/Question1-2.png)
-![ScatterplotWithOutliers](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/plots/plotWithOutliers.png)
 
-Program will read the given dataset by using the read_csv function which is a part of pandas library. In GarageArea Boxplot (refer below boxplot), we can see the outliers above the value 938.25. 
+Program will read the given dataset by using the read_csv function which is a part of pandas library. In GarageArea Boxplot (refer below boxplot), we can see the outliers above the value 938.25. We can see anomalies between the GaurageArea and SalePrice scatter plot.
 According to the InterQuartile range method, all the points outside the range (Q1-1.5*IQR, Q3+1.5*IQR)=(-27.75, 938.25) are the outliers where Q1 is 1st Quartile, Q3 3rd Quartile and IQR is InterQuartile range. In GarageArea feature, there are 21 outliers. 
 According the Z-score method, all the points outside the z-score range (-3,3) are outliers. The z-score is obtained by below formula z = (x – μ) / σ where x is point, x and σ are the mean and standard variance of the all the points. In GarageArea feature, there are 7 outliers.
 
 ![GarageAreaBoxPlot](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/plots/GarageAreaBoxPlot.png)
+![ScatterplotWithOutliers](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/plots/plotWithOutliers.png)
 
 
 2. Create Multiple Regression for the “Restaurant Revenue Prediction” dataset. Evaluate the model using RMSE and R2 score.
