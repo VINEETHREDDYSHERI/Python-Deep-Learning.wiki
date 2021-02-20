@@ -27,6 +27,7 @@ According the Z-score method, all the points outside the z-score range (-3,3) ar
 Program will read the given dataset by using the read_csv function which is a part of pandas library. From the value and plot(refer to below histogram plots) We can see that revenue has the right skewness. To remove the right skewness, apply logarithm over the revenue. To convert the categorical data to numerical data we can make use of the LabelEncoder from the sklearn.preprocessing module. Splitting the data to test and training and fit the regression model. The R2 square and RMSE obtained is very worst. The scatter plots show how well the model is performing.
 
 ![RevenueRightSkewness](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/plots/RevenueRightSkewness.png)
+After applying the logarithm to the revenue.
 ![RevenueNoSkewness](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/plots/RevenueNoSkewness.png)
 ![ActualVsPred-Q2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab5/screenshots/plots/ActualVsPred-Q2.png)
 
