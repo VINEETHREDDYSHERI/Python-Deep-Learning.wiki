@@ -33,7 +33,7 @@ Program will read the given dataset by using the read_csv function which is a pa
 
 Program will read the given dataset by using the read_csv function which is a part of pandas library. Replacing the null values present in the each column with the mean value. In the KMeans clustering algorithm, we need to mention the No.of cluster value. To get more accurate results gonna standardize the data by making use of **StandardScaler** which is part of **sklearn.preprocessing** package. These is the drawback of these algorithm. But there is a work around for finding these optimal and best cluster value by making use of the Elbow method. We gonna train the model with No.of Clusters ranging from 1 to 10 and find their interia. From the scatter plot between the No.of cluster ranging from 1 to 10 and Sum of squares within the cluster, we can find the 4 as the best NO.of cluster value (refer to below scatterplot). With 4 as the No.of cluster value, will train the Kmeans model with given dataset. Will predict each sample/row cluster value by using **predict()** function. The Silhouette score will indicates how well the model is performing. The score is 0.197 which indicates the model is performing good but not good as the previous model.
 
-![Question2_plot](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab6/screenshots/Question2_plot.png)
+![Question2_plot](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab6/screenshots/Question2-plot.png)
 
 
 
