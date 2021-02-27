@@ -17,6 +17,7 @@ Implementation:
 
 ![Question1-3](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab6/screenshots/Question1-3.png)
 
+Program will read the given dataset by using the read_csv function which is a part of pandas library. Replacing the null values present in the each column with the mean value. In the KMeans clustering algorithm, we need to mention the No.of cluster value. These is the drawback of these algorithm. But there is a work around for finding these optimal and best cluster value by making use of the Elbow method. We gonna train the model with No.of Clusters ranging from 1 to 10 and find their interia. From the scatter plot between the No.of cluster ranging from 1 to 10 and Sum of squares within the cluster, we can find the 3 as the best NO.of cluster value (refer to below scatterplot). With 3 as the No.of cluster value, will train the Kmeans model with given dataset. Will predict each sample/row cluster value by using **predict()** function. The Silhouette score will indicates how well the model is performing.
 
 ![Question1_Plot](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab6/screenshots/Question1_Plot.png)
 
@@ -30,9 +31,9 @@ Implementation:
 
 ![Question2-3](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab6/screenshots/Question2-3.png)
 
+Program will read the given dataset by using the read_csv function which is a part of pandas library. Replacing the null values present in the each column with the mean value. In the KMeans clustering algorithm, we need to mention the No.of cluster value. To get more accurate results gonna standardize the data by making use of **StandardScaler** which is part of **sklearn.preprocessing** package. These is the drawback of these algorithm. But there is a work around for finding these optimal and best cluster value by making use of the Elbow method. We gonna train the model with No.of Clusters ranging from 1 to 10 and find their interia. From the scatter plot between the No.of cluster ranging from 1 to 10 and Sum of squares within the cluster, we can find the 4 as the best NO.of cluster value (refer to below scatterplot). With 4 as the No.of cluster value, will train the Kmeans model with given dataset. Will predict each sample/row cluster value by using **predict()** function. The Silhouette score will indicates how well the model is performing. The score is 0.197 which indicates the model is performing good but not good as the previous model.
 
-
-![Question2_Plot](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab6/screenshots/Question2_Plot.png)
+![Question2_plot](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab6/screenshots/Question2_plot.png)
 
 
 
@@ -44,5 +45,6 @@ Implementation:
 
 ![Question3-3](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab6/screenshots/Question3-3.png)
 
+Program will read the given dataset by using the read_csv function which is a part of pandas library. Replacing the null values present in the each column with the mean value. In the KMeans clustering algorithm, we need to mention the No.of cluster value. To get more accurate results gonna standardize the data by making use of **StandardScaler** which is part of **sklearn.preprocessing** package. Also gonna apply Principal component analysis(PCA) which convert the given dataset from high dimensionality to low dimensionality which helps in preventing the overfitting. These is the drawback of these algorithm. But there is a work around for finding these optimal and best cluster value by making use of the Elbow method. We gonna train the model with No.of Clusters ranging from 1 to 10 and find their interia. From the scatter plot between the No.of cluster ranging from 1 to 10 and Sum of squares within the cluster, we can find the 4 as the best NO.of cluster value (refer to below scatterplot). With 4 as the No.of cluster value, will train the Kmeans model with given dataset. Will predict each sample/row cluster value by using **predict()** function. The Silhouette score will indicates how well the model is performing. The score is 0.40 which indicates the model is performing good but not as good as First model
 
-![Question3_Plot](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab6/screenshots/Question3_Plot.png)
+![Question3_plot](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab6/screenshots/Question3_plot.png)
