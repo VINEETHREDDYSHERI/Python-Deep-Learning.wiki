@@ -53,6 +53,6 @@ Video link: [ICP6 Video Link](https://youtu.be/zH-HXNeDx3E)
 
 Conclusion:
 
-In these ICP5, I learned about the machine learning Clustering algorithm, Data normalization and Principal component analysis which coverts the given high dimensionality dataset to low dimensionality by using PCA.
+In these ICP6, I learned about the machine learning Clustering algorithm, Data normalization and Principal component analysis which coverts the given high dimensionality dataset to low dimensionality by using PCA.
 
 The challenge I come across is getting to know how to plot the given clustering problem that contains more than 2 features. 
