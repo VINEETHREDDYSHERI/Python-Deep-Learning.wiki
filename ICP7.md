@@ -16,8 +16,10 @@ c. Set tfidf vectorizer argument to use stop_words='English' and see how accurac
 ![Question1-2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab7/screenshots/Question1-2.png)
 
 The fetch_20newsgroups dataset contains Newspaper articles with 20 different newsgroups. **TfidfVectorizer** is used to convert the given raw data into feature vector. These technique is called Term Frequency-Inverse Document Frequency(TF-IDF). By default **TfidfVectorizer** uses the unigram. 
+
 Using the LinearSVC model for classification task, the model was able to achieve 85.3% accuracy which is 7% more than the Naive Bayes model. 
 When LinearSVC is applied on the feature vector which is a combination of both Unigram and bigram, the model is performing slightly better than the previous model.
+
 When LinearSVC is applied on the feature vector after removing stop words and which includes combination of both Unigram and bigram, the model is performing better than the first model but not as good as second model. The variation is very small.
 
 
