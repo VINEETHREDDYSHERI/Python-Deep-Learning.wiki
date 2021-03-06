@@ -56,7 +56,7 @@ Lemmatization on the other hand converts given word to root word by taking the c
 The function **pos_tag()** returns Part of speech of the word in the corpus. The code **ne_chunk(pos_tag(word_tokens))** classifies the each word in the corpus to Name of the persons, Location, Organization. This is called Named Entity Recognition which is a subtask of information extraction. Trigram is a contiguous sequence of 3 words from a given sample of text.
 
 
-Video link: 
+Video link: [ICP7 Video Link](https://youtu.be/agehm0IRIX0)
 
 Conclusion:
 
