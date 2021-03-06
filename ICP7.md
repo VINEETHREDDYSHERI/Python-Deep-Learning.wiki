@@ -18,8 +18,11 @@ c. Set tfidf vectorizer argument to use stop_words='English' and see how accurac
 The fetch_20newsgroups dataset contains Newspaper articles with 20 different newsgroups. **TfidfVectorizer** is used to convert the given raw data into feature vector. These technique is called Term Frequency-Inverse Document Frequency(TF-IDF). By default **TfidfVectorizer** uses the unigram. 
 
 (a)When LinearSVC model is applied on the dataset, the model was able to achieve 85.3% accuracy which is 7% more than that of Naive Bayes model.
-(b)When LinearSVC is applied on the feature vector which is a combination of both Unigram and bigram, the model is performing slightly better than the previous model.
-(c)When LinearSVC is applied on the feature vector after removing stop words and which includes combination of both Unigram and bigram, the model is performing better than the first model but not as good as second model. The variation is very small.
+
+(b)When LinearSVC is applied on the feature vector which is a combination of both Unigram and bigram, the model is performing slightly better than the previous model. The accuracy is 85.7%.
+
+(c)When LinearSVC is applied on the feature vector after removing stop words and also including combination of both Unigram and bigram, the model is performing better than the first model but not as good as second model. The variation is very small. The accuracy is 85.6%.
+
 
 
 2. Extract the following web URL text using BeautifulSoupand save the result in a file “input.txt”. 
@@ -31,7 +34,6 @@ Apply the following on the “input.txt” file [Google Wiki](https://en.wikiped
 •Lemmatization 
 •Trigram
 •Named Entity Recognition
-
 
 ![Question2-1](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab7/screenshots/Question2-1.png)
 
@@ -52,6 +54,7 @@ Stemming converts the given word to its root word by following some predefined c
 Lemmatization on the other hand converts given word to root word by taking the context into consideration (i.e First find POS and then applies normalization rules to convert the word into root word). The Lemmatization is slow when compared to stemming. The root word obtained by Lemmatization is accurate since it takes context into consideration.
 
 The function **pos_tag()** returns Part of speech of the word in the corpus. The code **ne_chunk(pos_tag(word_tokens))** classifies the each word in the corpus to Name of the persons, Location, Organization. This is called Named Entity Recognition which is a subtask of information extraction. Trigram is a contiguous sequence of 3 words from a given sample of text.
+
 
 Video link: 
 
