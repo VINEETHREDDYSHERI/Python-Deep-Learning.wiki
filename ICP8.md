@@ -32,7 +32,7 @@ Remove the **Unnamed: 32** which contains  Null values and also drop **id** colu
 
 Remove the **Unnamed: 32** which contains  Null values and also drop **id** column which doesn't play any role in the prediction and also the target label(**diagnosis**). Convert the target label to the Numerical data using the LabelEncoder. Normalize the data using the **StandardScaler** which is part of sklearn.preprocessing package. Then Split the data into training and testing after reading the data from CSV into the pandas dataFrame. To create the model create the instance of the **Sequential()** which allow linear stock of layers. Add the layers to the model using **add()** function. The function **Dense()** will create dense layers(i.e all the nodes in previous and current layers are connected with a weight Wij). Defined two hidden layers with No.of nodes as 20 and 32respectively and used **Relu** activation function which will return 0 for negative numbers and same number for positive number.  In the Output layer, using only one node and **Sigmoid** activation function since the output is either 0, 1 (i.e M or B). Using **binary_crossentropy** as the loss function since the activation function is continuous. The **summary() ** function will provide the model architecture and also No.of parameters used. The accuracy of model on test data is near to 96% which is 14% more than model without normalization. Normalization is very crucial and important step in AI domain.
 
-Video link: 
+Video link: [ICP8 Video Link](https://youtu.be/P9x3f0nG0xk)
 
 Conclusion:
 
