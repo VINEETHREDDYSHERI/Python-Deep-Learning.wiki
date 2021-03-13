@@ -36,4 +36,4 @@ Video link: [ICP8 Video Link](https://youtu.be/P9x3f0nG0xk)
 
 Conclusion:
 
-In these ICP8, I learned about the Deep Learning domain and its applications which is very helpful in the NLP, speech and computer Vision. How to build and train a Neural network using Keras library. 
+In these ICP8, I learned about the Deep Learning domain and its applications which are very weirdly used in the NLP, speech and computer Vision. How to build and train a Neural network using Keras library.
