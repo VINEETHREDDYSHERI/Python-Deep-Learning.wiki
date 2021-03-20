@@ -28,7 +28,7 @@ Plotting the graph of training and validation phase Loss value with No.of epochs
 
 Load the MNIST dataset using **mnist.load_data()** function. Flatten the data which is of shape (28*28) to 784 size. Convert the image data values to Float datatype and also apply the scaling by dividing the 225 to normalize the values from 0 to 1. Convert the categorical labels into one-hot encoding using **to_categorical()**. Train the model for 10 epochs with the training dataset, the model contains two hidden layers each with 512 nodes and Relu activation function. Output layer contains 10 nodes and a softmax activation function. Sofmax activation is useful when dealing with Multi category label. The model accuracy after tenth epoch on validation data is 98.29% and loss is 0.0898. 
 
-Showing the First image in the test dataset using **matplotlib**. Model prediction for the below shown Test image is 7.
+Showing the First image in the test dataset using **matplotlib**. Model prediction for the below shown Test image is 7 which accurately classified the image with a probability of 1.
 
 ![Question2-testImg](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab9/screenshots/Question2-testImg.png)
 
