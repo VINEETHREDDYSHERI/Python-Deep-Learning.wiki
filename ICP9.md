@@ -63,7 +63,7 @@ Plotting the graph of training and validation phase Loss value with No.of epochs
 ![Question4-LossPlot](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab9/screenshots/Question4-LossPlot.png)
 
 
-**Video link:** 
+**Video link:** [ICPLAB9 VideoLink](https://youtu.be/-zwNSsn0u0w)
 
 **Conclusion:**
 
