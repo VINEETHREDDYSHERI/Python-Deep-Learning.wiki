@@ -6,7 +6,7 @@ Welcome to In-class Programming Assignment-10
 
 1) In the code provided, there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run.
 
-In the code, **input_dim** is not defined which is causing the error. After the training the model for 5 epochs the model is giving 92% accuracy on training dataset and 50.91% accuracy on the validation dataset.
+In the code, **input_dim** is not defined which is causing the error, So defined the variable and assigned a value 2000. And also replaced binary activation function with Softmax activation function as we are dealing with 3 categorical data labels. After the training the model for 5 epochs the model is giving 92% accuracy on training dataset and 50.91% accuracy on the validation dataset.
 
 ![Question1-1](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab10/screenshots/Question1-1.png)
 
