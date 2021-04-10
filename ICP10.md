@@ -48,4 +48,5 @@ The model as achieved 49% accuracy on the training dataset and 67.6% accuracy on
 **Conclusion:**
 
 In these ICP10, I learned about use of the embedding layer in NLP. The embedding layer will create similar representations for similar contexts. 
+
 The challenge which I faced in these ICP is running the program in the local. The problem is got resolved by the Google Colab application which provides free GPU.
