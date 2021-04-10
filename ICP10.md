@@ -43,7 +43,7 @@ The model as achieved 49% accuracy on the training dataset and 67.6% accuracy on
 ![Question3-4](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab10/screenshots/Question3-4.png)
 
 
-**Video link:** 
+**Video link:** [Video Link](https://youtu.be/eCVe40mXSKM)
 
 **Conclusion:**
 
