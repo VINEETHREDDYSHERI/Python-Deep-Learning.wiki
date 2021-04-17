@@ -41,4 +41,4 @@ Plots of Accuracy and No.of Epochs, Loss and No.of Epochs of the training and va
 **Conclusion:**
 In these ICP11, I learned about the Convolutional Neural Network and different layers that contains in the CNN. And also how to build, train and save the trained model which can loaded at later time without need to train the model again.
 
-The challenge I came across is while using the UseCase code which contains the incorrectly defined Input size(3*32*32) instead of (32*32*3) in the model definition. The CIFAR10 dataset contains images which are of size 32*32*3.
+The challenge I came across is while using the UseCase code which contains the incorrectly defined Input size (3,32,32) instead of (32,32,3) in the model definition. The CIFAR10 dataset contains images which are of size (32,32,3).
