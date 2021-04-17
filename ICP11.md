@@ -35,6 +35,8 @@ First four test images prediction
 ![UseCase-6](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICP11/screenshots/UseCase-6.png)
 
 Plots of Accuracy and No.of Epochs, Loss and No.of Epochs of the training and validation
+
+The model is overfitting where the test accuracy is almost constant even though the training accuracy is increasing.
 ![UseCase-8](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICP11/screenshots/UseCase-8.png)
 
 
