@@ -36,7 +36,8 @@ First four test images prediction
 
 Plots of Accuracy and No.of Epochs, Loss and No.of Epochs of the training and validation
 
-The model is overfitting where the test accuracy is almost constant even though the training accuracy is increasing.
+The test accuracy is almost constant even though the training accuracy is increasing after 7th epoch.
+The model is overfitting
 ![UseCase-8](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICP11/screenshots/UseCase-8.png)
 
 
