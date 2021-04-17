@@ -29,12 +29,14 @@ Plotted the graph between accuracy and No.of Epochs, Loss and No.of Epochs of th
 ![Problem-8](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICP11/screenshots/Problem-8.png)
 
 
-UseCase Model
+**UseCase Model**
+
 First four test images prediction
 ![UseCase-6](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICP11/screenshots/UseCase-6.png)
 
 Plots of Accuracy and No.of Epochs, Loss and No.of Epochs of the training and validation
 ![UseCase-8](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICP11/screenshots/UseCase-8.png)
+
 
 **Video link:**
 
