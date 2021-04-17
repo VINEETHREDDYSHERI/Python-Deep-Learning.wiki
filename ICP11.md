@@ -36,7 +36,7 @@ First four test images prediction
 Plots of Accuracy and No.of Epochs, Loss and No.of Epochs of the training and validation
 ![UseCase-8](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICP11/screenshots/UseCase-8.png)
 
-**Video link: **
+**Video link:**
 
 **Conclusion:**
 In these ICP11, I learned about the Convolutional Neural Network and different layers that contains in the CNN. And also how to build, train and save the trained model which can loaded at later time without need to train the model again.
