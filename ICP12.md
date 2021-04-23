@@ -8,7 +8,7 @@ Welcome to In-class Programming Assignment-12
 
 After loading the dataset, consider only **text** and **sentiment** columns for training the model. Perform pre-processing task on the **text** column for instance like converting all the characters to lower case and making using of Regular expression to remove unwanted data like @ / ' # . etc and also "rt" string. Converting the sentence to the vector format and use padding method to add extra zero's for maintaining the input vector of same size. Create the model using Word Embedding, LSTM RNN and Dense layer. After training the model for 10 epochs, the model was able to achieve 86% accuracy on training dataset and 65% accuracy on test dataset. Saved the model using using save() method of the model. Loaded the saved model using the load_model() that takes the model file name as the parameter which is part of the Keras.model package.
 
-The model was able to predict given sentence sentiment as POSITIVE with 93% certainty.
+The model was able to predict given sentence sentiment as POSITIVE with 93.37% certainty.
 
 2.Apply GridSearchCV on the source code provided in the class.
 
