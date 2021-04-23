@@ -61,7 +61,7 @@ Trying the find out the best hyper-parameter like **Batch size** and **Epochs** 
 ![Question3-7](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab12/screenshots/Question3-7.png)
 
 
-**Video link:** 
+**Video link:** [Video Link](https://youtu.be/3Fg-3QQUuHE)
 
 **Conclusion:** In these ICP12, I learned about the Recurrent Neural Network and how the weights update process takes place using the back propagation through time. Hyper-parameters like epochs and batchSize plays important in the accuracy of the algorithm. For these we can make use of GridSearch method to find the best hyper-parameters for our model.
 
