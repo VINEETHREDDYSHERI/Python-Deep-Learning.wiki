@@ -14,16 +14,16 @@ The model was able to predict given sentence sentiment as POSITIVE with 93% cert
 
 After loading the dataset, consider only **text** and **sentiment** columns for training the model. Perform pre-processing task on the **text** column for instance like converting all the characters to lower case and making using of Regular expression to remove unwanted data like @ / ' # . etc and also "rt" string. Converting the sentence to the vector format and use padding method to add extra zero's for maintaining the input vector of same size. Create the model using Word Embedding, LSTM RNN and Dense layer.
 
-Trying the find out the best hyper-parameter like **Batch size** and **Epochs** form the list [16,32,64] and [1,2,3] respectively. After the fitting training dataset on GridSearch algorithm with model and parameters list. The algorithm given the best **Batch size is 64** and **epochs is 3** with loss of 0.680511.
+Trying the find out the best hyper-parameter like **Batch size** and **Epochs** form the list [16,32,64] and [1,2,3] respectively. After the fitting training dataset on GridSearch algorithm with model and parameters list. The algorithm given the best **Batch size is 64** and **epochs is 3** with accuracy of 68.05%.
 
 3.Apply the code on spam dataset available in the source code (text classification on the spam.csv data set).
 
 After loading the SPAM dataset, consider only **v1** and **v2** columns for training the model. Perform pre-processing task on the **v2** column for instance like converting all the characters to lower case and making using of Regular expression to remove unwanted data like @ / ' # . etc. Converting the sentence to the vector format and use padding method to add extra zero's for maintaining the input vector of same size. Create the model using Word Embedding, LSTM RNN and Dense layer. After training the model for 5 epochs, the model was able to achieve 99.81% accuracy on training dataset and 98.1% accuracy on test dataset. Saved the model using using save() method of the model. Loaded the saved model using the load_model() that takes the model file name as the parameter which is part of the Keras.model package.
 
-Trying the find out the best hyper-parameter like **Batch size** and **Epochs** form the list [32,64] and [2,3] respectively. After the fitting training dataset on GridSearch algorithm with model and parameters list. The algorithm given the best **Batch size is 64** and **epochs is 3** with loss of 0.680511.
+Trying the find out the best hyper-parameter like **Batch size** and **Epochs** form the list [32,64] and [2,3] respectively. After the fitting training dataset on GridSearch algorithm with model and parameters list. The algorithm given the best **Batch size is 32** and **epochs is 2** with accuracy of 97.99%.
 
 **Video link:** 
 
 **Conclusion:** In these ICP12, I learned about the Recurrent Neural Network and how the weights update process takes place using the back propagation through time. Hyper-parameters like epochs and batchSize plays important in the accuracy of the algorithm. For these we can make use of GridSearch method to find the best hyper-parameters for our model.
 
-The challenge I came across is while using the UseCase code which contains the incorrectly defined Input size (3,32,32) instead of (32,32,3) in the model definition. The CIFAR10 dataset contains images which are of size (32,32,3).
+The challenge I came across is while loading the spam.csv dataset which is causing error of incorrect ending format which is resolve by loading the spam dataset using **ISO-8859-1** encoding.
