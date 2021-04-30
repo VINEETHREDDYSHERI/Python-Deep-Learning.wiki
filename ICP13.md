@@ -6,10 +6,6 @@ Welcome to In-class Programming Assignment-13
 
 **1. Add one more hidden layer to autoencoder.**
 
-**2. Do the prediction on the test data and then visualize one of the reconstructed version of that test data. Also, visualize the same test data before reconstruction using Matplotlib.**
-
-**4. plot loss and accuracy using the history object**
-
 ![/Question1 2 4-0](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-0.png)
 
 ![/Question1 2 4-1](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-1.png)
@@ -22,9 +18,12 @@ Welcome to In-class Programming Assignment-13
 
 ![/Question1 2 4-5](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-5.png)
 
+![/Question1 2 4-6](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-6.png)
+
 **Visualize the compressed version of the input data in the middle layer**
 
-![/Question1 2 4-6](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-6.png)
+![/Question1 2 4-7](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-7.png)
+
 
 
 **3. Repeat the question 2 on the denoisening autoencoder**
@@ -43,9 +42,11 @@ Welcome to In-class Programming Assignment-13
 
 ![Question3 4-6](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-6.png)
 
+![Question3 4-7](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-7.png)
+
 **Visualize the compressed version of the input data in the middle layer**
 
-![Question3 4-7](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-7.png)
+![Question3 4-8](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-8.png)
 
 
 **Video link:**
