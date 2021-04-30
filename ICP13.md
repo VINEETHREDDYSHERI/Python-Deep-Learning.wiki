@@ -6,6 +6,10 @@ Welcome to In-class Programming Assignment-13
 
 **1. Add one more hidden layer to autoencoder.**
 
+**2. Do the prediction on the test data and then visualize one of the reconstructed version of that test data. Also, visualize the same test data before reconstruction using Matplotlib.**
+
+**4. plot loss and accuracy using the history object**
+
 ![/Question1 2 4-0](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-0.png)
 
 ![/Question1 2 4-1](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-1.png)
