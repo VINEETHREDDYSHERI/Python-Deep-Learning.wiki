@@ -1,4 +1,4 @@
-Welcome to In-class Programming Assignment-12
+Welcome to In-class Programming Assignment-13
 
 **Objective:** Training the AutoEncoder to reduce the dimensionality of the given image and other model to remove the noise in the image.
 
@@ -10,11 +10,43 @@ Welcome to In-class Programming Assignment-12
 
 **4. plot loss and accuracy using the history object**
 
+![/Question1 2 4-0](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-0.png)
+
+![/Question1 2 4-1](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-1.png)
+
+![/Question1 2 4-2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-2.png)
+
+![/Question1 2 4-3](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-3.png)
+
+![/Question1 2 4-4](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-4.png)
+
+![/Question1 2 4-5](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-5.png)
+
+**Visualize the compressed version of the input data in the middle layer**
+
+![/Question1 2 4-6](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question1%202%204-6.png)
 
 
 **3. Repeat the question 2 on the denoisening autoencoder**
 
 **4. plot loss and accuracy using the history object**
+
+![Question3 4-1](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-1.png)
+
+![Question3 4-2](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-2.png)
+
+![Question3 4-3](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-3.png)
+
+![Question3 4-4](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-4.png)
+
+![Question3 4-5](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-5.png)
+
+![Question3 4-6](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-6.png)
+
+**Visualize the compressed version of the input data in the middle layer**
+
+![Question3 4-7](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-7.png)
+
 
 **Video link:**
 
