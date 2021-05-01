@@ -57,7 +57,7 @@ The Encoded representation size is 32. After adding the noise to the fashion MIN
 ![Question3 4-8](https://github.com/VINEETHREDDYSHERI/Python-Deep-Learning/blob/main/ICPLab13/screenshots/Question3%204-8.png)
 
 
-**Video link:**
+**Video link:** [Video Link](https://youtu.be/vF3_VI3chig)
 
 **Conclusion:** In these ICP13, I learned about the AutoEncoder and its components Encoder and Decoder. And also the wide range usage of the AutoEncoder for instance De-noising the Image to get more clarity image and, other one is  dimensionality reduction which will encode the given image such that it will occupy less memory and the image can also be reconstructed from the encoded representation.
 
